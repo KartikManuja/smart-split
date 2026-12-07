@@ -19,6 +19,10 @@ app.use('/api/expenses', expenseRoutes);
 app.use('/api/auth', authRoutes);
 app.use('/api/groups', groupRoutes);
 
+app.get('/', (req, res) => {
+  res.send('Smart Split API is Working');
+});
+
 app.get('/api/test', (req, res) => {
   res.json({ message: 'Server is working!' });
 });
