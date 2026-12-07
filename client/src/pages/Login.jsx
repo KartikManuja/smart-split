@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { useNavigate, Link } from 'react-router-dom';
 import api from '../api/axios';
 
 function Login() {
@@ -70,6 +70,11 @@ function Login() {
           Log In
         </button>
       </form>
+
+      <p className="text-sm text-text-muted mt-5 text-center">
+        Don&apos;t have an account?{' '}
+        <Link to="/register" className="text-accent hover:underline">Create one</Link>
+      </p>
     </div>
   </div>
 );
