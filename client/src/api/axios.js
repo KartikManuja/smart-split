@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const api = axios.create({
-  baseURL: 'https://smart-split-1-yiyk.onrender.com/api'
+  baseURL: 'https://smart-split-server.vercel.app/api'
 });
 
 api.interceptors.request.use((config) => {
